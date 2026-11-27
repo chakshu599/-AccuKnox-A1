@@ -29,15 +29,6 @@ env/
 *.sqlite
 *.sqlite3
 
-# Generated images
-*.png
-*.jpg
-*.jpeg
-*.svg
-
-# Sample data
-users.csv
-
 # IDE
 .vscode/
 .idea/
